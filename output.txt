@@ -1,0 +1,58 @@
+Experiment 1 – Git & GitHub Workflow
+Name: Rutuja Lavangare
+Roll No: 06
+Date: 08/01/2026
+
+1. Git Installation Verification:
+> git --version
+git version 2.44.0
+
+2. Git Configuration:
+> git config --global user.name "Rutuja Lavangare"
+> git config --global user.email "rutujalavangare09@gmail.com"
+
+3. Repository Creation:
+> git init
+Initialized empty Git repository in C:/Users/Rutuja/Desktop/git-practical/.git/
+
+4. Add and Commit Files:
+> git add .
+> git commit -m "Initial commit"
+[main (root-commit) e5c4a78] Initial commit
+1 file changed, 1 insertion(+)
+
+5. View Changes:
+> git status
+On branch main
+nothing to commit, working tree clean
+
+> git log
+commit e5c4a78 (HEAD -> main)
+Author: Rutuja Lavangare
+Message: Initial commit
+
+6. Branch Creation:
+> git branch feature1
+> git checkout feature1
+Switched to branch 'feature1'
+
+7. Modify and Commit:
+> git add .
+> git commit -m "Updated feature"
+[feature1 9c7a2d4] Updated feature
+
+8. Merge Branch:
+> git checkout main
+> git merge feature1
+Updating xxxx..xxxx
+Fast-forward
+
+9. Push to GitHub:
+> git remote add origin https://github.com/rutujalavangare9/Git-Practical.git
+> git push -u origin main
+
+10. Pull Request:
+Pull request created and merged successfully on GitHub.
+
+Result:
+Git operations (init, add, commit, branch, merge, push, pull request) were successfully executed.
